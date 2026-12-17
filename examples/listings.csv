@@ -1,0 +1,7 @@
+name,views,opens,purchases,revenue,waiting_hours
+"Sample A - paid article (seen, not opened)",58,2,0,0,30
+"Sample B - paid article (opened, not bought)",24,14,0,0,80
+Sample C - prompt pack (dashboard unreadable),16,unknown,0,unknown,50
+Sample D - prompt pack (small but opened),7,7,0,0,10
+Sample E - stamp set (not yet listed),0,0,0,0,5
+Sample F - ebook (selling),120,40,3,954,2
